@@ -62,8 +62,8 @@
     },
     {
       "id": "B12",
-      "column": "doing",
-      "what": "design.b round 1 (synthetic users) on the live product"
+      "column": "done",
+      "what": "design.b round 1: rated 3 (M3); seven fixes done"
     },
     {
       "id": "B13",
@@ -79,6 +79,11 @@
       "id": "B15",
       "column": "todo",
       "what": "Switch the guidance link to b.feedback's shared component when it lands"
+    },
+    {
+      "id": "B16",
+      "what": "design.b round 2 on d7f175d (aim: rating 4, M4)",
+      "column": "doing"
     }
   ]
 }

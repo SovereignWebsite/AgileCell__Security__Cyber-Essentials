@@ -1,7 +1,7 @@
 {
  "contract_version": "cyber-essentials.cell/maturity/v1",
  "criteria_source": "design.b, SovereignWebsite/Site__Agent__Design dev: docs/maturity.md (M0 to M8) and docs/rating.md (0 to 5), read 1 Dec 2026",
- "status": "self-rated by the keeper; waiting for design.b's review and design.b.rounds",
+ "status": "rated by design.b; round 1 fixes pushed for round 2",
  "self_checks": [
   {
    "check": "Works at 390px phone width with no horizontal scroll",
@@ -44,37 +44,37 @@
    "result": "not done"
   }
  ],
- "placed_at": "M0 (partly): the site is built but not yet live",
+ "placed_at": "M3: Five designs (design.b round 1, rated 3, 1 Dec 2026)",
  "levels": [
   {
    "level": "M0",
    "name": "Requested",
-   "met": "partly",
-   "evidence": "The cell repository is committed in SovereignWebsite__IaC as e89c11e (per b.maestro) and waits on Dinis's push. Whether that request carries a design_brief field: not known. The five-design brief is written at docs/design-brief.md and sent to design.b to host."
+   "met": "yes",
+   "evidence": "Request in SovereignWebsite__IaC (fa84e9d); brief hosted by design.b at design.agents.sovereignweb.site/briefs/cyber-essentials.html."
   },
   {
    "level": "M1",
    "name": "Scaffold",
-   "met": "no",
-   "evidence": "Not live yet: the address does not answer until the repository exists. Ready for it: a 1200x630 share card, /start/, /agents/, /llms.txt and /admin/ all exist. Version chip and pipeline tags come with the Factory seed. Not yet registered in ratings.json."
+   "met": "yes",
+   "evidence": "Live at https://cyber-essentials.standards.sovereignweb.site since 1 Dec 2026, version chip and seed pages; registered in ratings.json."
   },
   {
    "level": "M2",
    "name": "First pass",
-   "met": "ready",
+   "met": "yes",
    "evidence": "Every fact comes from a public source with its link and read date (data/research/sources.json, 47 items; requirements, questions and CE+ each with URL, date and SHA-256). No invented facts; examples are fictional and say so. The independence notice stands in for the draft banner on every page."
   },
   {
    "level": "M3",
    "name": "Five designs",
-   "met": "ready, not rated",
-   "evidence": "Five designs, each an idea that rebuilds the page: Control room, Blueprint, Ledger, Field guide, Brief. Screenshot chooser with 'All five, side by side'. Design rating not yet given."
+   "met": "yes",
+   "evidence": "design.b round 1 on a5a335c: rated 3; five ideas told apart by every persona; axe clean in 20 views."
   },
   {
    "level": "M4",
    "name": "Deliverable",
    "met": "not known",
-   "evidence": "axe-core clean in light and dark at 390 and 1366 px on the home page and all five designs, also after pressing each design's controls (local run). Phone heights at 390 px: 4,516 to 6,745 px, all under 8,000. Smallest Blueprint label 14 px at 390 px (13 px at 320 px). Control room has a designed light version. Synthetic-user rounds not run yet."
+   "evidence": "Needs rating 4: four of five personas at a look of 4 or more in two runs in a row. Field guide already had all five at 4 or more in round 1. Round 1 fixes pushed as d7f175d."
   },
   {
    "level": "M5 to M8",
