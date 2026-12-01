@@ -1,0 +1,166 @@
+{
+ "contract_version": "cyber-essentials.cell/spend/v1",
+ "cap_usd": {
+  "openrouter": 15
+ },
+ "calls": [
+  {
+   "when": "2026-12-01T15:32:20+00:00",
+   "who": "designs sub-agent",
+   "provider": "openrouter",
+   "model": "google/gemini-2.5-flash-image",
+   "purpose": "Field guide design illustration 'fg-hero' (flat abstract, no text)",
+   "estimated_usd": 0.05,
+   "status": "done",
+   "actual_usd": 0.038342106,
+   "file": "site/assets/img/fg-hero.webp",
+   "bytes": 18938,
+   "size": "1024x1024"
+  },
+  {
+   "when": "2026-12-01T15:32:31+00:00",
+   "who": "designs sub-agent",
+   "provider": "openrouter",
+   "model": "google/gemini-2.5-flash-image",
+   "purpose": "Field guide design illustration 'fg-firewalls' (flat abstract, no text)",
+   "estimated_usd": 0.05,
+   "status": "done",
+   "actual_usd": 0.038341215,
+   "file": "site/assets/img/fg-firewalls.webp",
+   "bytes": 62274,
+   "size": "1024x1024"
+  },
+  {
+   "when": "2026-12-01T15:32:38+00:00",
+   "who": "designs sub-agent",
+   "provider": "openrouter",
+   "model": "google/gemini-2.5-flash-image",
+   "purpose": "Field guide design illustration 'fg-secure-configuration' (flat abstract, no text)",
+   "estimated_usd": 0.05,
+   "status": "done",
+   "actual_usd": 0.038340621,
+   "file": "site/assets/img/fg-secure-configuration.webp",
+   "bytes": 12234,
+   "size": "1024x1024"
+  },
+  {
+   "when": "2026-12-01T15:32:43+00:00",
+   "who": "designs sub-agent",
+   "provider": "openrouter",
+   "model": "google/gemini-2.5-flash-image",
+   "purpose": "Field guide design illustration 'fg-security-update-management' (flat abstract, no text)",
+   "estimated_usd": 0.05,
+   "status": "done",
+   "actual_usd": 0.038340027,
+   "file": "site/assets/img/fg-security-update-management.webp",
+   "bytes": 18670,
+   "size": "1024x1024"
+  },
+  {
+   "when": "2026-12-01T15:32:46+00:00",
+   "who": "b.cyber-essentials",
+   "provider": "elevenlabs",
+   "model": "eleven_multilingual_v2",
+   "voice": "Daniel - Steady Broadcaster (premade, onwK4e9ZLuTAKqWW03F9)",
+   "purpose": "explainer v1 voice, scene s01-title (131 characters)",
+   "estimated_usd": 0.0238,
+   "status": "done",
+   "actual_usd": 0.0238
+  },
+  {
+   "when": "2026-12-01T15:32:46+00:00",
+   "who": "b.cyber-essentials",
+   "provider": "elevenlabs",
+   "model": "eleven_multilingual_v2",
+   "voice": "Daniel - Steady Broadcaster (premade, onwK4e9ZLuTAKqWW03F9)",
+   "purpose": "explainer v1 voice, scene s02-five (142 characters)",
+   "estimated_usd": 0.0258,
+   "status": "done",
+   "actual_usd": 0.0258
+  },
+  {
+   "when": "2026-12-01T15:32:46+00:00",
+   "who": "b.cyber-essentials",
+   "provider": "elevenlabs",
+   "model": "eleven_multilingual_v2",
+   "voice": "Daniel - Steady Broadcaster (premade, onwK4e9ZLuTAKqWW03F9)",
+   "purpose": "explainer v1 voice, scene s03-levels (206 characters)",
+   "estimated_usd": 0.0374,
+   "status": "done",
+   "actual_usd": 0.0375
+  },
+  {
+   "when": "2026-12-01T15:32:46+00:00",
+   "who": "b.cyber-essentials",
+   "provider": "elevenlabs",
+   "model": "eleven_multilingual_v2",
+   "voice": "Daniel - Steady Broadcaster (premade, onwK4e9ZLuTAKqWW03F9)",
+   "purpose": "explainer v1 voice, scene s04-units (211 characters)",
+   "estimated_usd": 0.0383,
+   "status": "done",
+   "actual_usd": 0.0384
+  },
+  {
+   "when": "2026-12-01T15:32:46+00:00",
+   "who": "b.cyber-essentials",
+   "provider": "elevenlabs",
+   "model": "eleven_multilingual_v2",
+   "voice": "Daniel - Steady Broadcaster (premade, onwK4e9ZLuTAKqWW03F9)",
+   "purpose": "explainer v1 voice, scene s05-msp (221 characters)",
+   "estimated_usd": 0.0402,
+   "status": "done",
+   "actual_usd": 0.0402
+  },
+  {
+   "when": "2026-12-01T15:32:46+00:00",
+   "who": "b.cyber-essentials",
+   "provider": "elevenlabs",
+   "model": "eleven_multilingual_v2",
+   "voice": "Daniel - Steady Broadcaster (premade, onwK4e9ZLuTAKqWW03F9)",
+   "purpose": "explainer v1 voice, scene s06-do (209 characters)",
+   "estimated_usd": 0.038,
+   "status": "done",
+   "actual_usd": 0.038
+  },
+  {
+   "when": "2026-12-01T15:32:46+00:00",
+   "who": "b.cyber-essentials",
+   "provider": "elevenlabs",
+   "model": "eleven_multilingual_v2",
+   "voice": "Daniel - Steady Broadcaster (premade, onwK4e9ZLuTAKqWW03F9)",
+   "purpose": "explainer v1 voice, scene s07-end (115 characters)",
+   "estimated_usd": 0.0209,
+   "status": "done",
+   "actual_usd": 0.0209
+  },
+  {
+   "when": "2026-12-01T15:32:49+00:00",
+   "who": "designs sub-agent",
+   "provider": "openrouter",
+   "model": "google/gemini-2.5-flash-image",
+   "purpose": "Field guide design illustration 'fg-user-access-control' (flat abstract, no text)",
+   "estimated_usd": 0.05,
+   "status": "done",
+   "actual_usd": 0.038342106,
+   "file": "site/assets/img/fg-user-access-control.webp",
+   "bytes": 10072,
+   "size": "1024x1024"
+  },
+  {
+   "when": "2026-12-01T15:32:55+00:00",
+   "who": "designs sub-agent",
+   "provider": "openrouter",
+   "model": "google/gemini-2.5-flash-image",
+   "purpose": "Field guide design illustration 'fg-malware-protection' (flat abstract, no text)",
+   "estimated_usd": 0.05,
+   "status": "done",
+   "actual_usd": 0.03833973,
+   "file": "site/assets/img/fg-malware-protection.webp",
+   "bytes": 21594,
+   "size": "1024x1024"
+  }
+ ],
+ "caps": {
+  "elevenlabs_note": "Shared team account; quote and ledger entry from elevenlabs.b before any call (D11). Film voice v1: 1,241 credits, reported to elevenlabs.b 1 Dec 2026."
+ }
+}

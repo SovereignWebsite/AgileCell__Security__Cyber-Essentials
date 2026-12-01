@@ -2,7 +2,77 @@
   "backlog": [
     {
       "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
+      "what": "Read standards.sgit.ai's standards-as-data approach and reuse it",
+      "status": "done"
+    },
+    {
+      "id": "B2",
+      "what": "The standard as data: Requirements v3.3, Danzell questions v16 (by number), CE+ v3.2, 280 links",
+      "status": "done"
+    },
+    {
+      "id": "B3",
+      "what": "Research: 49 scoping rules, 47 public sources, the MSP question",
+      "status": "done"
+    },
+    {
+      "id": "B4",
+      "what": "Fractal model: unit schema, roll-up, certificate and estate views, two fictional examples",
+      "status": "done"
+    },
+    {
+      "id": "B5",
+      "what": "Forkable: data in the owner's fork; doors for organisations and consultants",
+      "status": "done"
+    },
+    {
+      "id": "B6",
+      "what": "Tools: readiness check, evidence tracker, renewals (.ics), agent with consent",
+      "status": "done"
+    },
+    {
+      "id": "B7",
+      "what": "Five designs with a screenshot chooser; design.b round 0 notes fixed",
+      "status": "done"
+    },
+    {
+      "id": "B8",
+      "what": "Explainer film as code, v1 (voice: ElevenLabs premade, labelled)",
+      "status": "done"
+    },
+    {
+      "id": "B9",
+      "what": "Admin section and design maturity self-rating",
+      "status": "done"
+    },
+    {
+      "id": "B10",
+      "what": "Product site live at cyber-essentials.standards.sovereignweb.site",
+      "status": "doing"
+    },
+    {
+      "id": "B11",
+      "what": "Cell site live at cyber-essentials.security.cells.sovereignweb.site",
+      "status": "doing"
+    },
+    {
+      "id": "B12",
+      "what": "design.b round 1 (synthetic users) on the live product",
+      "status": "todo"
+    },
+    {
+      "id": "B13",
+      "what": "Release the film as video-v1 once Dinis approves its digest",
+      "status": "todo"
+    },
+    {
+      "id": "B14",
+      "what": "Check two IASME-only points by hand (remote or on-site CE+ testing, sample-size method)",
+      "status": "todo"
+    },
+    {
+      "id": "B15",
+      "what": "Switch the guidance link to b.feedback's shared component when it lands",
       "status": "todo"
     }
   ]

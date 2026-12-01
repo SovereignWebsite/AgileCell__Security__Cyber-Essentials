@@ -1,0 +1,14 @@
+{"contract_version":"cyber-essentials.cell/agents/v1","cell":"AgileCell Security Cyber-Essentials","started":"2026-12-01","instructed_by":"Dinis Cruz, relayed by b.maestro",
+"agents":[
+ {"name":"b.cyber-essentials","role":"Lead of the cell: plan, fractal model, tools, pages, film, integration","session":"https://claude.ai/code/session_01Kw9UwFHAPqhPxFKNShwLpz","kind":"session"},
+ {"name":"standard-requirements","role":"NCSC Requirements for IT Infrastructure v3.3 into 217 linked nodes, near verbatim","kind":"sub-agent of the lead"},
+ {"name":"standard-questions","role":"IASME Danzell question set v16 (106 questions) read and structured; verbatim text kept out of the public data","kind":"sub-agent of the lead"},
+ {"name":"standard-ceplus","role":"NCSC CE+ Test Specification v3.2 into 5 test cases, process and sampling rules","kind":"sub-agent of the lead"},
+ {"name":"research-scoping","role":"49 scoping rules, the MSP question, and 47 public sources","kind":"sub-agent of the lead"},
+ {"name":"questions-linker","role":"Own-words topics for every question, 280 links between questions, requirements, tests and terms","kind":"sub-agent of the lead"},
+ {"name":"designs","role":"The five home designs and the picker","kind":"sub-agent of the lead"}
+],
+"asked":[
+ {"name":"b.factory","for":"Create the cell repository through SovereignWebsite__IaC (asked by b.maestro)","session":"https://claude.ai/code/session_01Kw9UwBqEqrxrSBwvLEVJY6"},
+ {"name":"b.design","for":"design maturity criteria (docs/maturity.md) and the rating","session":"https://claude.ai/code/session_01Kw9UwDmfLmMC1vktxw9rF1"}
+]}

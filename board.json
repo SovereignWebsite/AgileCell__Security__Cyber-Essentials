@@ -7,8 +7,78 @@
   "cards": [
     {
       "id": "B1",
+      "column": "done",
+      "what": "Read standards.sgit.ai's standards-as-data approach and reuse it"
+    },
+    {
+      "id": "B2",
+      "column": "done",
+      "what": "The standard as data: Requirements v3.3, Danzell questions v16 (by number), CE+ v3.2, 280 links"
+    },
+    {
+      "id": "B3",
+      "column": "done",
+      "what": "Research: 49 scoping rules, 47 public sources, the MSP question"
+    },
+    {
+      "id": "B4",
+      "column": "done",
+      "what": "Fractal model: unit schema, roll-up, certificate and estate views, two fictional examples"
+    },
+    {
+      "id": "B5",
+      "column": "done",
+      "what": "Forkable: data in the owner's fork; doors for organisations and consultants"
+    },
+    {
+      "id": "B6",
+      "column": "done",
+      "what": "Tools: readiness check, evidence tracker, renewals (.ics), agent with consent"
+    },
+    {
+      "id": "B7",
+      "column": "done",
+      "what": "Five designs with a screenshot chooser; design.b round 0 notes fixed"
+    },
+    {
+      "id": "B8",
+      "column": "done",
+      "what": "Explainer film as code, v1 (voice: ElevenLabs premade, labelled)"
+    },
+    {
+      "id": "B9",
+      "column": "done",
+      "what": "Admin section and design maturity self-rating"
+    },
+    {
+      "id": "B10",
+      "column": "doing",
+      "what": "Product site live at cyber-essentials.standards.sovereignweb.site"
+    },
+    {
+      "id": "B11",
+      "column": "doing",
+      "what": "Cell site live at cyber-essentials.security.cells.sovereignweb.site"
+    },
+    {
+      "id": "B12",
       "column": "todo",
-      "what": "Write the brief"
+      "what": "design.b round 1 (synthetic users) on the live product"
+    },
+    {
+      "id": "B13",
+      "column": "todo",
+      "what": "Release the film as video-v1 once Dinis approves its digest"
+    },
+    {
+      "id": "B14",
+      "column": "todo",
+      "what": "Check two IASME-only points by hand (remote or on-site CE+ testing, sample-size method)"
+    },
+    {
+      "id": "B15",
+      "column": "todo",
+      "what": "Switch the guidance link to b.feedback's shared component when it lands"
     }
   ]
 }
