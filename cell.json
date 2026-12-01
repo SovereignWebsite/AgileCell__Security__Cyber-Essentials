@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Security__Cyber-Essentials",
+  "title": "Cyber Essentials, cell by cell",
+  "topic": "security",
+  "name": "cyber-essentials",
+  "address": "https://cyber-essentials.security.cells.sovereignweb.site",
+  "description": "The UK Cyber Essentials scheme as data, worked fractally: each part of an organisation runs its own cell and they roll up to one view. For end users and consultants; forkable.",
+  "lead": "b.cyber-essentials@SovereignWebsite.dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}
