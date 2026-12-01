@@ -52,17 +52,17 @@
     },
     {
       "id": "B10",
-      "column": "doing",
+      "column": "done",
       "what": "Product site live at cyber-essentials.standards.sovereignweb.site"
     },
     {
       "id": "B11",
-      "column": "doing",
+      "column": "done",
       "what": "Cell site live at cyber-essentials.security.cells.sovereignweb.site"
     },
     {
       "id": "B12",
-      "column": "todo",
+      "column": "doing",
       "what": "design.b round 1 (synthetic users) on the live product"
     },
     {

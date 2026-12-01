@@ -48,17 +48,17 @@
     {
       "id": "B10",
       "what": "Product site live at cyber-essentials.standards.sovereignweb.site",
-      "status": "doing"
+      "status": "done"
     },
     {
       "id": "B11",
       "what": "Cell site live at cyber-essentials.security.cells.sovereignweb.site",
-      "status": "doing"
+      "status": "done"
     },
     {
       "id": "B12",
       "what": "design.b round 1 (synthetic users) on the live product",
-      "status": "todo"
+      "status": "doing"
     },
     {
       "id": "B13",
