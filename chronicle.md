@@ -12,7 +12,8 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - 16:10 UTC. design.b's early review: five real ideas, not skins; four notes, all fixed by 16:35 UTC.
 - 18:30 UTC. Dinis: the product goes to cyber-essentials.standards.sovereignweb.site, and this cell keeps its own site for the cell's work (D12).
 - 21:15 UTC. Dinis gives the word in b.factory's session; both repositories are created.
-- 21:45 UTC. The product is pushed to dev, every seed check passing (build, link previews, quality, HTML validity, axe).
+- 21:22 UTC. The product is pushed to dev, every seed check passing (build, link previews, quality, HTML validity, axe); its Pages deploy succeeds.
+- 21:24 UTC. This cell site is pushed, generated from the cell's records.
 
 ## Decisions
 

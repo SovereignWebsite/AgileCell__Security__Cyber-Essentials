@@ -2,8 +2,9 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
-- 2026-12-01 21:45 UTC: the product is pushed to Site__Standards__Cyber-Essentials dev (982421e); this cell site follows.
-- 2026-12-01 21:24 UTC: both repositories created by SovereignWebsite__IaC at Dinis's word (d2f0677, fa84e9d).
+- 2026-12-01 21:24 UTC: this cell site pushed to dev (d7a1d37), with the cell's records filled in.
+- 2026-12-01 21:22 UTC: the product pushed to Site__Standards__Cyber-Essentials dev (982421e); its deploy passed.
+- 2026-12-01 21:15 UTC: both repositories created by SovereignWebsite__IaC at Dinis's word (d2f0677, fa84e9d).
 - 2026-12-01 18:30 UTC: at Dinis's word, two sites: the product at cyber-essentials.standards.sovereignweb.site, this cell site for the cell's work.
 - 2026-12-01 16:35 UTC: design.b's four round-0 notes fixed on the five designs.
 - 2026-12-01 15:46 UTC: work kept safe in the encrypted sgit vault nivnr2ea.
