@@ -99,6 +99,36 @@
       "id": "B19",
       "what": "Swap in b.feedback's shared feedback box when it lands",
       "column": "todo"
+    },
+    {
+      "id": "B20",
+      "what": "Round 3: Control room key before tiles in larger type; a symbol in each heat-map cell; full unit names on phones",
+      "column": "todo"
+    },
+    {
+      "id": "B21",
+      "what": "Round 3: Blueprint dashed lines off labels; larger, higher-contrast small capitals",
+      "column": "todo"
+    },
+    {
+      "id": "B22",
+      "what": "Round 3: one line per door page on how to apply and to whom, linking the official list of certification bodies (to be checked against the source)",
+      "column": "todo"
+    },
+    {
+      "id": "B23",
+      "what": "Round 3: Control room and Field guide under 8,000 px at 320 px",
+      "column": "todo"
+    },
+    {
+      "id": "B24",
+      "what": "Round 3: Control room, Blueprint, Ledger and Brief each in their own shape below the first screen",
+      "column": "todo"
+    },
+    {
+      "id": "B25",
+      "what": "Round 3: sceptic notes on Control room's green Yes and on Ledger",
+      "column": "todo"
     }
   ]
 }
