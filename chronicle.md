@@ -15,6 +15,12 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - 21:22 UTC. The product is pushed to dev, every seed check passing (build, link previews, quality, HTML validity, axe); its Pages deploy succeeds.
 - 21:24 UTC. This cell site is pushed, generated from the cell's records.
 
+## 2 December 2026
+
+- 00:10 UTC. design.b round 2 rates the product 4 (M4, deliverable).
+- 00:40 UTC. Dinis shares the product with an outside reader; every page gets dated sources and a feedback link.
+- 00:58 UTC. Dinis: "we are ok now with the cyber-essentials project". The cell is delivered and on watch.
+
 ## Decisions
 
 See docs/decisions.md (D1 to D12).

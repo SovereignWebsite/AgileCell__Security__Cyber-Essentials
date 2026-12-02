@@ -94,6 +94,11 @@
       "id": "B18",
       "what": "M5: Dinis picks a design and gives his yes on the site",
       "column": "todo"
+    },
+    {
+      "id": "B19",
+      "what": "Swap in b.feedback's shared feedback box when it lands",
+      "column": "todo"
     }
   ]
 }
