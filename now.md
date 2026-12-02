@@ -13,6 +13,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 
 ## Waiting on Dinis
 
+- https://cyber-essentials.standards.sovereignweb.site/designs/ - The product is rated 4 (M4). Dinis can look at the five designs, pick one for the home page, and give his yes: that is M5.
 - https://cyber-essentials.standards.sovereignweb.site/studio/ - Dinis can watch the explainer film v1 and give guidance on it; it is released as video-v1 only once he approves its manifest digest.
 - https://cyber-essentials.standards.sovereignweb.site/scope/ - Decision D4, the MSP answer, states an inference beyond the public sources (marked as inference on the page). Dinis can read it and say if it should lead the front page.
 - https://iasme.co.uk/cyber-essentials/ - Two IASME-only points stay "unverified" (remote or on-site CE+ testing, and the sample-size method): iasme.co.uk refuses automated reads, so a person needs to check them in a browser.

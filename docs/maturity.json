@@ -1,7 +1,7 @@
 {
  "contract_version": "cyber-essentials.cell/maturity/v1",
  "criteria_source": "design.b, SovereignWebsite/Site__Agent__Design dev: docs/maturity.md (M0 to M8) and docs/rating.md (0 to 5), read 1 Dec 2026",
- "status": "rated by design.b; round 1 fixes pushed for round 2",
+ "status": "rated 4 by design.b on d7f175d; M5 is Dinis's recorded yes",
  "self_checks": [
   {
    "check": "Works at 390px phone width with no horizontal scroll",
@@ -44,7 +44,7 @@
    "result": "not done"
   }
  ],
- "placed_at": "M3: Five designs (design.b round 1, rated 3, 1 Dec 2026)",
+ "placed_at": "M4: Deliverable (design.b round 2, rated 4, 2 Dec 2026)",
  "levels": [
   {
    "level": "M0",
@@ -73,14 +73,14 @@
   {
    "level": "M4",
    "name": "Deliverable",
-   "met": "not known",
-   "evidence": "Needs rating 4: four of five personas at a look of 4 or more in two runs in a row. Field guide already had all five at 4 or more in round 1. Round 1 fixes pushed as d7f175d."
+   "met": "yes",
+   "evidence": "design.b round 2 on d7f175d: rated 4. Field guide had four or more of five personas at a look of 4+ in rounds 1 and 2; axe clean; every page under 8,000 px at 390; motion and hand checks pass. Review: design.b docs/reviews/cyber-essentials/2026-12-02-round-2.md (9931a91)."
   },
   {
    "level": "M5 to M8",
    "name": "Owner levels",
    "met": "no",
-   "evidence": "These are the owner's. Dinis can look at the designs on the site and give guidance there once it is live."
+   "evidence": "M5 is the owner's: Dinis can look at the five designs on the site, pick one, and give his yes there."
   }
  ]
 }

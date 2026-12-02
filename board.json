@@ -82,8 +82,18 @@
     },
     {
       "id": "B16",
-      "what": "design.b round 2 on d7f175d (aim: rating 4, M4)",
+      "what": "design.b round 2: rated 4 (M4), deliverable",
+      "column": "done"
+    },
+    {
+      "id": "B17",
+      "what": "Round 2 polish: code key first, jargon on Control room's first screen, Brief table on phones, part names in Field guide, nav strip edge, what happens after a door",
       "column": "doing"
+    },
+    {
+      "id": "B18",
+      "what": "M5: Dinis picks a design and gives his yes on the site",
+      "column": "todo"
     }
   ]
 }
