@@ -2,6 +2,15 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 2026-12-04 02:30 UTC: session title now shows status as emoji ("🟢 💤 🛠️ ... delivered (M4); on watch"): healthy and idle, because Dinis said the project is fine as it stands. The design pick, the film, the MSP inference and the IASME checks wait on him whenever he wants; nothing is blocked.
+- 2026-12-04 02:30 UTC: found that earlier now.md updates had not landed (a capital letter in the line they were matched against); the entries below restore them from the commit history.
+- 2026-12-02 01:27 UTC: design.b round 3 (a5f310a): keeps 4 (M4); Brief a yes from all five personas. Six suggestions in the backlog (B20 to B25), held until Dinis or a reader asks.
+- 2026-12-02 00:58 UTC: Dinis: "we are ok now with the cyber-essentials project". The cell is delivered and on watch.
+- 2026-12-02 00:55 UTC: the product has a real outside reader. Every page and design names its public sources with the date read and says it is not official guidance; Start has a "Send feedback" button (0d9da6c).
+- 2026-12-02 00:35 UTC: round 2 polish live (f7dfdb3).
+- 2026-12-02 00:10 UTC: design.b round 2 rated the product 4 (M4, deliverable).
+- 2026-12-01 23:58 UTC: design.b round 1 rated the product 3 (M3); all seven fixes pushed (d7f175d).
+- 2026-12-01 23:12 UTC: the product is live at https://cyber-essentials.standards.sovereignweb.site after the certificate nudge.
 - 2026-12-01 21:24 UTC: this cell site pushed to dev (d7a1d37), with the cell's records filled in.
 - 2026-12-01 21:22 UTC: the product pushed to Site__Standards__Cyber-Essentials dev (982421e); its deploy passed.
 - 2026-12-01 21:15 UTC: both repositories created by SovereignWebsite__IaC at Dinis's word (d2f0677, fa84e9d).
