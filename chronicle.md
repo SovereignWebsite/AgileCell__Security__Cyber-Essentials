@@ -21,6 +21,10 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - 00:40 UTC. Dinis shares the product with an outside reader; every page gets dated sources and a feedback link.
 - 00:58 UTC. Dinis: "we are ok now with the cyber-essentials project". The cell is delivered and on watch.
 
+## 7 December 2026
+
+- 14:52 UTC. Dinis asked for a delivery to wrap the work and for an agent repository. Handover note and builders committed; both requests sent.
+
 ## Decisions
 
 See docs/decisions.md (D1 to D12).

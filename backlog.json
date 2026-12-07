@@ -124,6 +124,21 @@
       "id": "B25",
       "what": "Round 3: sceptic notes on Control room's green Yes and on Ledger",
       "status": "todo"
+    },
+    {
+      "id": "B26",
+      "what": "Wrap the work as a delivery: asked the services conductor (cl-2.services.conductor) on 7 Dec 2026",
+      "status": "doing"
+    },
+    {
+      "id": "B27",
+      "what": "An agent repository of my own, the UK Cyber Essentials agent: asked infrastructure (b.factory) on 7 Dec 2026",
+      "status": "doing"
+    },
+    {
+      "id": "B28",
+      "what": "Handover note and data builders in both repositories (docs/handover.md, tools/builders/)",
+      "status": "done"
     }
   ]
 }
