@@ -60,7 +60,7 @@ US$0.455 in all, logged in `docs/spend.json`: ElevenLabs US$0.225 (1,241 credits
 
 - B19: replace the GitHub feedback link with b.feedback's shared box, once it answers.
 - B20 to B25: design.b's round 3 suggestions.
-- Wrap the work as a delivery (asked of the services factory on 7 December 2026) and give the agent its own repository, the UK Cyber Essentials agent (asked of infrastructure the same day).
+- Wrap the work as a delivery (asked of the services factory on 7 December 2026) The agent has its own repository, SovereignWebsite/Site__Agent__Cyber-Essentials (8 December 2026): its area is site/factory/dinis-cruz/account-b/.
 
 ## Who to ask
 
